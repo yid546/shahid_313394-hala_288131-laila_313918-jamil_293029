@@ -1,0 +1,213 @@
+/*
+===================================================
+BWP401: دليل فعاليات دبي - ملف الأنماط المخصص (dubai_styles.css)
+التصميم: أزرق ملكي وفضي (Blue & Silver/Gold)
+===================================================
+*/
+
+:root {
+    /* الألوان الأساسية */
+    --primary-blue: #003366; /* الأزرق الملكي الداكن (النيلي) */
+    --secondary-silver: #c0c0c0; /* الفضي البارد للمحددات الحدودية */
+    --accent-gold: #FFD700; /* الذهبي الخفيف للتأكيد والتمييز */
+    --light-bg: #ffffff; /* خلفية الصفحة البيضاء */
+    --text-light: #f8f9fa;
+    --text-dark: #212529;
+}
+
+body {
+    /* تطبيق الخطوط المطلوبة لزيادة الوضوح والجاذبية */
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    line-height: 1.7;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
+    direction: rtl; /* ضمان الاتجاه من اليمين لجميع العناصر */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+/* ----------------------------------
+   1. تخصيص الألوان والمكونات العامة
+   ---------------------------------- */
+
+.bg-dark-custom {
+    background-color: var(--primary-blue) !important; /* خلفية الـ Navbar والـ Footer */
+}
+
+.text-gold-custom {
+    color: var(--accent-gold) !important; /* لون النصوص المميزة */
+}
+
+.bg-accent-custom {
+    background-color: var(--accent-gold) !important; /* خلفية القسم الترويجي (Hero) */
+    color: var(--primary-blue) !important;
+}
+
+.border-accent-custom {
+    border-color: var(--accent-gold) !important; /* الحدود التحتية المميزة */
+}
+
+/* ----------------------------------
+   2. تخصيص شريط التنقل (Navbar)
+   ---------------------------------- */
+
+.navbar .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+    color: rgba(255, 255, 255, 0.75); /* لون نص عادي فاتح */
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--accent-gold) !important;
+}
+
+
+/* ----------------------------------
+   3. تخصيص الأزرار (Buttons)
+   ---------------------------------- */
+
+.btn-primary-custom {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+    color: var(--text-light); 
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #001f3f; /* لون أغمق عند التحويم */
+    border-color: #001f3f;
+    color: var(--text-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 51, 102, 0.4);
+}
+
+/* زر تصنيف الأقسام في الرئيسية (Pill Button) */
+.btn-category-pill {
+    background-color: var(--light-bg);
+    color: var(--primary-blue);
+    border: 1px solid var(--secondary-silver);
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-category-pill:hover {
+    background-color: var(--primary-blue);
+    color: var(--accent-gold);
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(0, 51, 102, 0.3);
+}
+
+/* ----------------------------------
+   4. تخصيص بطاقات الفعالية (Event Cards)
+   ---------------------------------- */
+
+.event-card-custom {
+    transition: all 0.3s ease;
+    border: none;
+    border-left: 5px solid var(--accent-gold); /* لمسة بسيطة مميزة لبطاقات دبي */
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+.event-card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.event-card-custom .card-img-top {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-badge-custom {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: var(--accent-gold);
+    color: var(--primary-blue);
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+/* ----------------------------------
+   5. تخصيص قسم التواصل (About/Contact)
+   ---------------------------------- */
+
+.card-header-custom {
+    background-color: var(--primary-blue); 
+    color: var(--secondary-silver); 
+    border-bottom: 3px solid var(--accent-gold);
+}
+
+.team-img-custom {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 4px solid var(--accent-gold); /* إطار ذهبي لصور الفريق */
+    padding: 3px;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.btn-outline-secondary {
+    color: var(--primary-blue);
+    border-color: var(--secondary-silver);
+}
+.btn-outline-secondary:hover {
+    background-color: var(--primary-blue);
+    color: var(--text-light);
+    border-color: var(--primary-blue);
+}
+
+/* ----------------------------------
+   6. التذييل (Footer) و وسائل التواصل الاجتماعي
+   ---------------------------------- */
+
+.social-links-custom a {
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-links-custom a:hover {
+    color: var(--accent-gold) !important;
+    transform: translateY(-2px);
+}
+
+/* ----------------------------------
+   7. التجاوب (Responsiveness)
+   ---------------------------------- */
+@media (max-width: 992px) {
+    .event-card-custom .card-img-top {
+        height: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 2rem 1rem !important;
+    }
+    .hero-section .display-5 {
+        font-size: 1.75rem;
+    }
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}

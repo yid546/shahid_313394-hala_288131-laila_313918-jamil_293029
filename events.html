@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استعراض الكل - فعاليات دبي الكبرى</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom shadow-lg">
+            <div class="container">
+                <a class="navbar-brand text-gold-custom fw-bold" href="index.html">
+                    <i class="fas fa-city me-2"></i> دليل فعاليات دبي
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">الرئيسية</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="events.html">استعراض الكل</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">عن الدليل</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-sm btn-gold-custom text-dark-custom fw-bold" href="contact.html">تواصل معنا</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <h1 class="text-center mb-4 display-5 fw-bold text-dark-custom border-bottom pb-2">جميع الفعاليات القادمة في دبي</h1>
+
+        <div class="row mb-5 p-3 rounded-3 bg-light shadow-sm">
+            <div class="col-md-6 mb-3">
+                <div class="input-group input-group-lg">
+                    <input type="text" id="searchInput" class="form-control" placeholder="ابحث عن فعالية، معرض، أو موقع في دبي...">
+                    <button class="btn btn-gold-custom" type="button">
+                        <i class="fas fa-search me-1"></i> بحث
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <select class="form-select form-select-lg" id="categoryFilter">
+                    <option value="all">جميع التصنيفات</option>
+                    <option value="تجارة">تقنية وابتكار</option>
+                    <option value="ثقافة">عقارات واستثمار</option>
+                    <option value="موسيقى">ترفيه وفنون</option>
+                </select>
+            </div>
+            <div class="col-md-3 mb-3">
+                <input type="date" class="form-control form-control-lg" id="dateFilter">
+            </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="allEvents">
+            
+            <div class="col">
+                <div class="card event-card-custom h-100 shadow">
+                    <img src="img/leisure-event-concert-party-in-the-park-dubai.avif" class="card-img-top" alt="قمة الذكاء الاصطناعي" style="max-height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark-custom fw-bold">قمة دبي العالمية للذكاء الاصطناعي</h5>
+                        <span class="badge bg-secondary-dark text-gold-custom mb-2"><i class="fas fa-microchip me-1"></i> تقنية وابتكار</span>
+                        <p class="card-text small text-muted">أضخم تجمع لقادة التكنولوجيا والمبتكرين في المنطقة.</p>
+                        
+                        <ul class="list-unstyled small mt-3">
+                            <li><i class="fas fa-calendar-alt me-2 text-gold-custom"></i> 20 سبتمبر 2025</li>
+                            <li><i class="fas fa-map-marker-alt me-2 text-gold-custom"></i> مركز دبي التجاري العالمي</li>
+                        </ul>
+                        
+                        <a href="event.html?id=1" class="btn btn-sm btn-gold-custom w-100 mt-2">عرض التفاصيل <i class="fas fa-arrow-left me-1"></i></a> </div>
+                </div>
+            </div>
+            
+            <div class="col">
+                <div class="card event-card-custom h-100 shadow">
+                    <img src="img/event2.jpg" class="card-img-top" alt="فعالية عقارية" style="max-height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark-custom fw-bold">معرض سيتي سكيب دبي العقاري</h5>
+                        <span class="badge bg-secondary-dark text-gold-custom mb-2"><i class="fas fa-building me-1"></i> عقارات واستثمار</span>
+                        <p class="card-text small text-muted">عرض أضخم المشاريع العقارية وفرص الاستثمار في دبي.</p>
+                        
+                        <ul class="list-unstyled small mt-3">
+                            <li><i class="fas fa-calendar-alt me-2 text-gold-custom"></i> 25 سبتمبر 2025</li>
+                            <li><i class="fas fa-map-marker-alt me-2 text-gold-custom"></i> مركز إكسبو دبي</li>
+                        </ul>
+                        
+                        <a href="event.html?id=2" class="btn btn-sm btn-gold-custom w-100 mt-2">عرض التفاصيل <i class="fas fa-arrow-left me-1"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card event-card-custom h-100 shadow">
+                    <img src="img/y2.jpg" class="card-img-top" alt="حفل غنائي" style="max-height: 250px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title text-dark-custom fw-bold">مهرجان موسيقى الـ 1010</h5>
+                        <span class="badge bg-secondary-dark text-gold-custom mb-2"><i class="fas fa-guitar me-1"></i> ترفيه وفنون</span>
+                        <p class="card-text small text-muted">أكبر تجمع فني في دبي لنجوم الموسيقى العالمية.</p>
+                        
+                        <ul class="list-unstyled small mt-3">
+                            <li><i class="fas fa-calendar-alt me-2 text-gold-custom"></i> 28 سبتمبر 2025</li>
+                            <li><i class="fas fa-map-marker-alt me-2 text-gold-custom"></i> مدرج دبي أوبرا</li>
+                        </ul>
+                        
+                        <a href="event.html?id=3" class="btn btn-sm btn-gold-custom w-100 mt-2">عرض التفاصيل <i class="fas fa-arrow-left me-1"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+
+        <nav aria-label="Page navigation" class="mt-5">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                    <a class="page-link text-dark" href="#" tabindex="-1">السابق</a>
+                </li>
+                <li class="page-item active"><a class="page-link bg-gold-custom border-gold-custom text-dark-custom" href="#">1</a></li>
+                <li class="page-item"><a class="page-link text-dark" href="#">2</a></li>
+                <li class="page-item"><a class="page-link text-dark" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link text-dark" href="#">التالي</a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    <footer class="bg-dark-custom text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="text-gold-custom">دليل فعاليات دبي</h5>
+                    <p class="small">بوابة لاستكشاف أهم المؤتمرات والمعارض والعروض في مدينة دبي.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-gold-custom">روابط سريعة</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-white-50">الرئيسية</a></li>
+                        <li><a href="events.html" class="text-white-50">استعراض الكل</a></li>
+                        <li><a href="about.html" class="text-white-50">عن الدليل</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-gold-custom">تواصل معنا</h5>
+                    <p class="small">البريد الإلكتروني: info@dubai-events.com</p>
+                    <div class="social-links-custom">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-gold-custom">
+            <div class="text-center small">
+                <p class="mb-0">© 2025 دليل فعاليات دبي. جميع الحقوق محفوظة.</p>
+                <p class="text-muted mt-1" > shahid_313394 ,hala_288131 ,laila_313918 , jamil_293029</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
